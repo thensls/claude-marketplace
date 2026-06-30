@@ -7,6 +7,7 @@ This is the NSLS curated plugin marketplace for Claude Code.
 | Plugin | Source | Description |
 |--------|--------|-------------|
 | [superpowers](https://github.com/obra/superpowers) | obra/superpowers | TDD, debugging, collaboration patterns |
+| [hermes-tweet](https://github.com/Xquik-dev/hermes-tweet) | Xquik-dev/hermes-tweet | Native Hermes Agent X/Twitter plugin with read-first workflows and approval-gated social actions |
 | [compound-engineering](https://github.com/EveryInc/compound-engineering-plugin) | EveryInc/compound-engineering-plugin | 29 agents, 22 commands, 19 skills |
 | [coding-tutor](https://github.com/EveryInc/compound-engineering-plugin) | EveryInc/compound-engineering-plugin | Personalized coding tutorials with spaced repetition |
 

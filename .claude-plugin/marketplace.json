@@ -35,7 +35,8 @@
       "tags": ["hermes-agent", "twitter", "x", "social-media", "automation"],
       "source": {
         "source": "github",
-        "repo": "Xquik-dev/hermes-tweet"
+        "repo": "Xquik-dev/hermes-tweet",
+        "ref": "c93bb7646db6017de54bb96b984dce461edc442c"
       }
     }
   ]
